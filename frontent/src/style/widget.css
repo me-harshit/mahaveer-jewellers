@@ -1,0 +1,168 @@
+.widget-container-1 {
+    display: flex;
+    gap: 20px;
+    padding: 26px 30px;
+}
+
+.widget_box {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    padding: 10px 15px 20px;
+    -webkit-box-shadow: 2px 4px 10px 1px rgba(0, 0, 0, 0.47);
+    box-shadow: 2px 4px 10px 1px rgba(201, 201, 201, 0.47);
+    border-radius: 10px;
+    height: 185px;
+    width: 100%;
+}
+
+.left, .right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 4px;
+}
+
+.left a{
+    text-decoration: none;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 24px;
+    color: rgb(160, 160, 160);
+    text-transform: capitalize;
+  }
+
+.number {
+    font-size: 40px;
+    font-weight: 400;
+  }
+
+.link {
+    width: max-content;
+    font-size: 14px;
+    border-bottom: 1px solid gray;
+}
+
+.widget-container-2 {
+    display: flex;
+    gap: 20px;
+    padding: 20px 30px 10px;
+    justify-content: space-between;
+}
+
+.table {
+    flex: auto;
+}
+
+/* .table th{
+    padding: 12px 16px 12px;
+} */
+
+.table td{
+    padding: 8px;
+}
+
+.heading h2{
+    font-size: 24px !important;
+    font-weight: bold !important;
+    color: rgb(160, 160, 160) !important;
+    padding-left: 10px !important;
+    margin-bottom: 15px !important;
+    line-height: 1.2 !important;
+}
+
+.chart {
+    margin-bottom: 15px;
+    padding: 20px 20px 20px;
+    -webkit-box-shadow: 2px 4px 10px 1px rgba(0, 0, 0, 0.47);
+    box-shadow: 2px 4px 10px 1px rgba(201, 201, 201, 0.47);
+    border-radius: 10px;
+    width: 300px !important;
+    height: 390px;
+}
+
+
+  /* Tablet responsiveness (screens between 820px and 1080px) */
+  @media only screen and (min-width: 820px) and (max-width: 1080px) {
+    .heading h2 {
+        font-size: 16px !important;
+    }
+
+    .widget-container-1 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 5 equal columns */
+    }
+
+    .widget_box{
+        height: 150px;
+    }
+
+    .title {
+        font-size: 18px;
+    }
+
+    .number {
+        font-size: 30px;
+    }
+
+    .n_wt {
+        margin-top: -25px;
+    }
+    
+    .chart {
+        display: none;
+    }
+
+    .table th{
+        font-size: 13px;
+        padding: 4px;
+    }
+
+    .table td{
+        font-size: 12px;
+        padding: 4px;
+    }
+  
+}
+
+
+ @media only screen and (min-width: 1180px) and (max-width: 1190px)  {
+    .heading h2 {
+        font-size: 16px !important;
+    }
+
+    .widget-container-1 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 5 equal columns */
+        gap: 40px;
+    }
+
+    .widget_box{
+        height: 150px;
+    }
+
+    .title {
+        font-size: 18px;
+    }
+
+    .number {
+        font-size: 30px;
+    }
+
+    .n_wt {
+        margin-top: -35px;
+    }
+
+    .table th{
+        font-size: 13px;
+        padding: 4px;
+    }
+
+    .table td{
+        font-size: 12px;
+        padding: 4px;
+    }
+  
+}

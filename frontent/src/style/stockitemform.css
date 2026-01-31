@@ -1,0 +1,119 @@
+.stockitemform-container {
+    padding: 30px 30px 10px;
+}
+
+.stockitemform-container h2 {
+    font-size: 26px;
+    text-transform: capitalize;
+    font-weight: bold;
+    color: rgb(160, 160, 160);
+}
+
+.name_search {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.label_input_form {
+    padding-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.label_input_form label {
+    margin-right: 10px;
+    padding-top: 10px;
+    font-size: 15px;
+}
+
+.label_input_form input {
+    border: 0.5px solid lightgray;
+    padding: 4px;
+    width: 109px;
+}
+
+.add_item {
+    background-color: rgb(100, 57, 255) !important;
+    margin-left: 10px !important;
+    margin-top: -5px !important;
+    padding: 5px 10px 5px !important;
+}
+
+.table_item {
+    /* min-height: 500px; */
+    overflow-y: auto;
+    padding-top: 30px;
+    padding-right: 10px;
+}
+
+.MuiTableCell-head {
+    position: sticky;
+    top: 0;
+    z-index: 10; /* Ensure the header stays on top */
+    background-color: white; /* Optional: Give a background color to the sticky header */
+}
+
+.table_item td {
+    padding: 8px;
+    text-transform: uppercase;
+}
+
+.table_item th {
+    padding: 8px 16px 8px;
+    text-transform: uppercase;
+}
+
+
+/* Tablet responsiveness (screens between 820px and 1080px) */
+@media only screen and (min-width: 820px) and (max-width: 1080px) {
+
+    .stockitemform-container {
+        padding: 20px 20px 10px;
+    }
+
+    .stockitemform-container h2 {
+        font-size: 16px;
+    }
+
+    .name_search {
+        gap: 10px;
+        align-items: center;
+    }
+
+    .table_item th {
+        font-size: 13px;
+        padding: 4px;
+        text-transform: none;
+    }
+
+    .table_item td{
+        font-size: 12px;
+        padding: 2px;
+    }
+
+    .table_image {
+        width: 30px;
+        height: 30px;
+    }
+
+}
+
+@media only screen and (min-width: 1180px) and (max-width: 1190px)  {
+
+    .stockitemform-container h2 {
+        font-size: 16px;
+    }
+
+    .table_item td {
+        font-size: 12px;
+        padding: 2px;
+    }
+
+    .table_item th {
+        font-size: 13px;
+        padding: 4px;
+        text-transform: none;
+    }
+}

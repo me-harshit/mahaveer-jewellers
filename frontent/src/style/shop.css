@@ -1,0 +1,49 @@
+.shop-widgets {
+    padding: 10px 30px 10px;
+}
+
+.name_serarch {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 0.5px solid lightgray;
+    padding: 3px;
+    height: fit-content;
+}
+
+.table_item .print_bttn {
+    margin-left:25px;
+}
+
+
+
+/* Tablet responsiveness (screens between 820px and 1080px) */
+@media only screen and (min-width: 820px) and (max-width: 1080px) {
+    .table_item .print_bttn {
+        display: none;
+    }
+
+    .table_item .delet_bttn {
+        font-size: 25px !important;
+        min-width: 0px !important;
+    }
+}
+
+@media only screen and (min-width: 1180px) and (max-width: 1190px)  {
+    .table_item .print_bttn {
+        display: none;
+    }
+
+    .table_item .delet_bttn {
+        font-size: 25px !important;
+        min-width: 0px !important;
+    }
+}
+
+
+

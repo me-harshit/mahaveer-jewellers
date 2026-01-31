@@ -1,0 +1,28 @@
+.home{
+    display: flex;
+    overflow: none;
+}
+
+.home-container {
+    flex: 6;
+}
+
+.widget-loader {
+  display: flex;
+  padding-top: 25%;
+  justify-content: center;
+  align-items: center;
+}
+
+.table-loader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+/* Tablet responsiveness (screens between 820px and 1080px) */
+@media only screen and (min-width: 820px) and (max-width: 1080px) {
+    .home {
+        overflow: auto; /* Enable scrolling if needed */
+    }
+}

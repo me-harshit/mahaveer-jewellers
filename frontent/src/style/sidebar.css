@@ -1,0 +1,99 @@
+.sidebar {
+    flex: 1.1;
+    border-right: 0.5px solid rgb(230, 227, 227);
+    min-height: 100vh;
+    background-color: white;
+  }
+  
+  .top {
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    padding-top: 10px;
+    justify-content: center;
+  }
+  
+  .logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #6439ff;
+    padding-left: 5px;
+  }
+  
+  hr {
+    height: 0;
+    border: 0.5px solid rgb(181, 181, 181);
+  }
+  
+  .center {
+    padding-left: 10px;
+  }
+  
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  li {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Smooth transition for background color */
+  }
+  
+  li:hover {
+    background-color: #ece8ff; /* Hover background color */
+  }
+  
+  li.active {
+    background-color: #ece8ff; /* Active background color */
+    font-weight: bold; /* Optional: change text styling for active item */
+  }
+  
+  .icon {
+    font-size: 18px;
+    color: #7451f8;
+  }
+  
+  span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #888;
+    margin-left: 10px;
+  }
+  
+  .mid-center {
+    margin-top: 70%;
+  }
+  
+  .bottom {
+    margin-top: 70%;
+  }
+  
+  .avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+  }
+  
+
+  /* Tablet responsiveness (screens between 820px and 1080px) */
+ @media only screen and (min-width: 820px) and (max-width: 1080px) {
+  .logo {
+    font-size: 15px;
+    padding-right: 10px;
+  }
+  span {
+    font-size: 13px;
+  }
+
+}
+
+@media only screen and (min-width: 1180px) and (max-width: 1190px)  {
+  span {
+    font-size: 13px;
+  }
+}

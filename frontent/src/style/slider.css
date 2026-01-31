@@ -1,0 +1,17 @@
+.banner_img{
+  width: 100%;
+}
+
+.carasousel{
+  margin-top: 10;
+}
+
+
+/* Tablet responsiveness (screens between 820px and 1080px) */
+@media only screen and (min-width: 820px) and (max-width: 1080px) {
+  .banner_img{
+      object-fit: cover;
+  }
+}
+
+
